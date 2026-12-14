@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <title>照片之歌</title>
+  <title>Melody behind the story</title>
   <meta name="description" content="上傳一張照片，AI 會讀它，並為它寫一首曲子。">
-  <meta property="og:title" content="照片之歌">
+  <meta property="og:title" content="Melody behind the story">
   <meta property="og:description" content="上傳一張照片，AI 會讀它，並為它寫一首曲子。">
   <style>
     html, body { margin: 0; height: 100%; background: #050509; overflow: hidden; }
     #unity-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; background: #050509; outline: none; touch-action: none; }
     #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
                color: #f3efe6; font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; transition: opacity .6s; }
-    #loading h1 { font-weight: 700; font-size: 28px; letter-spacing: .2em; margin: 0; }
+    #loading h1 { font-weight: 700; font-size: 28px; letter-spacing: .06em; text-align: center; padding: 0 16px; margin: 0; }
     #bar { width: 220px; height: 3px; background: rgba(255, 255, 255, .15); border-radius: 2px; overflow: hidden; }
     #fill { height: 100%; width: 0; background: #f59e47; transition: width .2s; }
     #msg { font-size: 13px; opacity: .65; }
@@ -21,7 +21,7 @@
 <body>
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <h1>照片之歌</h1>
+    <h1>Melody behind the story</h1>
     <div id="bar"><div id="fill"></div></div>
     <div id="msg">載入中，第一次會比較久</div>
   </div>

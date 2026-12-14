@@ -1,4 +1,4 @@
-// Cloudflare Worker: a tiny relay between the web version of 照片之歌 and Gemini.
+// Cloudflare Worker: a tiny relay between the web version of Melody behind the story and Gemini.
 // The page never holds the API key; this Worker adds it from a secret (GEMINI_API_KEY).
 //
 // Setup (Cloudflare dashboard ▸ Workers & Pages ▸ Create ▸ Worker):

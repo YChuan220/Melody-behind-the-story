@@ -1,4 +1,4 @@
-# 照片之歌 Melody behind the story
+# Melody behind the story
 
 上傳一張照片，AI 會讀它，並為它寫一首曲子。
 
